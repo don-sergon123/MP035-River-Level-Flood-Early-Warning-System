@@ -1,0 +1,4 @@
+station_id,station_name,advisory_m,warning_m,critical_m
+ST001,Upstream,2.0,2.5,3.0
+ST002,Midstream,2.5,3.0,3.5
+ST003,Downstream,3.0,3.5,4.0
